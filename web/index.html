@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小蛙蛙助手 · 控制台</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">🖥️ 小蛙蛙助手</div>
+      <div class="topbar-right">
+        <span id="who" class="who"></span>
+        <button id="logout" class="link-btn hidden">退出</button>
+      </div>
+    </header>
+
+    <!-- 登录 -->
+    <section id="login-view" class="card login-card">
+      <h1>登录控制台</h1>
+      <p class="muted">用 setup.bat 里设置的管理员账号登录</p>
+      <form id="login-form" autocomplete="on">
+        <label>用户名<input id="login-user" name="username" autocomplete="username" required /></label>
+        <label>密码<input id="login-pass" name="password" type="password" autocomplete="current-password" required /></label>
+        <button type="submit" class="primary" id="login-btn">登录</button>
+      </form>
+      <div id="login-error" class="error hidden"></div>
+    </section>
+
+    <!-- 主面板 -->
+    <section id="panel-view" class="hidden">
+      <div class="card">
+        <div class="card-head">
+          <h1>我的电脑</h1>
+          <span id="agent-count" class="muted"></span>
+        </div>
+        <div id="agents" class="agent-list"></div>
+        <button id="add-agent" class="dashed-btn">＋ 绑定新电脑</button>
+        <div id="code-box" class="code-box hidden"></div>
+      </div>
+      <p class="hint">私信机器人时说「1号电脑」，任务就派到对应那台；不说编号时，只有一台才会默认用它。</p>
+
+      <details id="admin-panel" class="card admin hidden">
+        <summary>全部电脑（管理员）</summary>
+        <div id="admin-body" class="admin-body"></div>
+      </details>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

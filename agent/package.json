@@ -1,0 +1,23 @@
+{
+  "name": "xwwzhushou-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "小蛙蛙助手本地电脑助手：企微私信控制的 Windows 常驻代理（Win10 / Win11）",
+  "main": "bin/xwwzhushou-agent.js",
+  "bin": {
+    "xwwzhushou-agent": "bin/xwwzhushou-agent.js"
+  },
+  "scripts": {
+    "start": "node bin/xwwzhushou-agent.js run",
+    "wizard": "node bin/xwwzhushou-agent.js wizard",
+    "status": "node bin/xwwzhushou-agent.js status",
+    "install": "node bin/xwwzhushou-agent.js install",
+    "uninstall": "node bin/xwwzhushou-agent.js uninstall"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32"
+  ]
+}

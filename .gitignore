@@ -1,0 +1,16 @@
+# 配置与密钥
+server/.env
+agent/.env
+
+# 依赖与产物
+node_modules/
+server/node_modules/
+server/logs/
+*.log
+
+# 本地加密数据（data.enc 和 .key 必须一起备份，别提交）
+server/data/
+
+# 临时文件
+tmp-*.json
+tmp-*.tar.gz

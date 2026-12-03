@@ -1,0 +1,8 @@
+{
+  "botToken": "123456:ABC-your-telegram-bot-token",
+  "server": "http://localhost:3000",
+  "gatewayToken": "和 server/.env 里的 BOT_GATEWAY_TOKEN 一致",
+  "users": {
+    "123456789": "后台用户的 _id（MongoDB users._id）"
+  }
+}
